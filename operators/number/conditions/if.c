@@ -1,0 +1,23 @@
+#include <stdio.h>
+int main()
+{
+     int num;
+     printf("enter num");
+     scanf("%d",&num);
+
+      if(num > 10)
+      { 
+        printf("%d num is greater than 10\n" ,num);
+
+      }
+       
+      else if  (num < 10)
+       {
+        printf("%d num is less than 10\n" ,num);
+      }
+      else  {
+         printf("%d is equal to 10\n" ,num);
+      }
+      return 0;
+
+}
